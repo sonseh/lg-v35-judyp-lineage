@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1797080948,
+    "type": "unofficial",
+    "version": "24.0",
+    "files": [
+      {
+        "filename": "lineage-24.0-20261212-UNOFFICIAL-judyp.zip",
+        "sha256": "0e07fefcaaf06237af48259f6c04bb84736cabde729e756e8135272d7256bd13",
+        "size": 1050364864,
+        "url": "https://github.com/sonseh/lg-v35-judyp-lineage/releases/download/24.0-20261212/lineage-24.0-20261212-UNOFFICIAL-judyp.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37
+      }
+    ]
+  }
+]
